@@ -52,6 +52,10 @@ without the pull request.
 
 - The pull request title says what is possible after the merge, in a few words: a verb and a noun
   phrase without an article, such as `Add Psalm security analysis`. It is never the branch name.
+- An issue title follows the same rule. A bug title names the failure, such as
+  `Workflow without label throws TypeError`. No title has brackets or a prefix such as `[Bug]:`.
+  The rules for labels and milestones are in
+  https://github.com/open-dxp/.github/blob/main/CONTRIBUTING.md
 - The repository merges by squash. The title becomes the commit on the default branch.
 - The pull request text names the change in plain sentences. A title that says it all needs no text.
 - Every claim in the text is backed by the code or a test. A claim about BC has a test.
